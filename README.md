@@ -1,0 +1,48 @@
+# Missing Middle Infrastructure
+
+**Community compute. Useful heat. Local capability.**
+
+A proposed Australian infrastructure delivery company, developed from [Installing the Missing Middle](https://github.com/auraofintelligence/installing-the-missing-middle). The company coordinates sites, funding, procurement, specialist installation, commissioning and an agreed transition into local management. This is a working business and delivery model, not a statement that a company has been registered or contracts awarded.
+
+## The operating model
+
+- Invite participation across all postcodes in parallel. The planning scenario remains 3,000 rack-equivalent nodes for a future population of 30 million, with deployment following suitable hosts, workloads, people, finance and engineering.
+- Develop local ready SET Co-op capacity alongside site development. Once the relevant co-op is established and has accepted a defined agreement, it can provide contracted outreach, workforce, training, media and management services.
+- Aim for local management at commissioning or soon afterwards. If the receiving operator is not ready, name the interim operator, retained responsibilities, review date and remaining conditions.
+- Record management commencement separately from asset ownership, progressive acquisition, data custody and software hosting.
+- Engage specialist suppliers through bounded work packages. The identified UPS pathway is UPS installation only, subject to the supplier's own agreement. It does not appoint a wider delivery team or imply broader services.
+- Keep installer margin, operating fees, investor returns, acquisition payments and hardware renewal budgets distinct. Keep voluntary contribution and non-monetary C-Hour separate from money.
+
+## Read the foundation
+
+[Company and operating model](docs/COMPANY-AND-OPERATING-MODEL.md)  
+[Implementation and acceptance matrix](docs/IMPLEMENTATION-MATRIX.md)  
+[Cloudflare setup](docs/CLOUDFLARE-SETUP.md)  
+[Source and system audit](docs/SYSTEMS-AUDIT.md)  
+[Current direction](briefs/current-direction.md)  
+[Full public manuscript](content/plan.md)
+
+The private CMS and project command centre are planned in a separate repository. This public site contains explanatory material and approved public output only. A repository's visibility does not itself secure a deployed application.
+
+## Connected programmes
+
+- [ready SET Co-op](https://ready-setco.auraofintelligence.workers.dev/index.html): formation, workforce and local operations pathway.
+- [Co-op formation and governance source](https://github.com/auraofintelligence/ready-set-co-op-trust-hub): separately maintained.
+- [Cultural Intelligence Node](https://github.com/auraofintelligence/ready-set-co-op-cultural-intelligence-node): local workloads, learning, cultural permissions and node briefs.
+- [Joyful Responsible Abundance](https://auraofintelligence.github.io/joyful-responsible-abundance/index.html): wider purpose, shared capacity and practical local control.
+
+The co-op hub is being developed independently. This repository defines its own integration boundary and does not modify that hub.
+
+## Hosting and current status
+
+Target hosting is the owner's **Cloudflare Workers account**, with GitHub-connected automatic builds. No ChatGPT Sites project is used.
+
+The public source and deployment foundation are being prepared. No live Cloudflare URL, database, login service, supplier appointment or operating handover is claimed by this README. The command centre is a specification until its implementation gates and access checks are completed.
+
+## Source, rights and continuity
+
+The original repository remains unchanged. This is an independent derivative, with source provenance recorded in [FORK-PROVENANCE.md](FORK-PROVENANCE.md). Existing source documents and artwork keep their original rights and provenance. The active company material uses role-based responsibilities.
+
+[Strange But True Public Source Licence](LICENCE.md). Original work copyright 2026 Luke Nathan Hayes / Strange But True / Aura of Intelligence. Commercial and corporate rights remain reserved.
+
+Prepared 27 November 2026. Australian English, AUD and metric units.

@@ -1,28 +1,68 @@
-# Cloudflare setup
+# Cloudflare setup: exact steps
 
-Target: the owner's Cloudflare Workers account. This repository does not use ChatGPT Sites or deploy to GitHub Pages.
+## Review the plans now
 
-## Public site, short setup
+No Cloudflare setup is needed to read these:
 
-Connect after the GitHub publication workflow has succeeded and committed `content/publication-manifest.json`.
+- [Full company plan, PDF](https://raw.githubusercontent.com/auraofintelligence/missing-middle-infrastructure/main/downloads/Installing-the-Missing-Middle-Plan.pdf)
+- [Short company and operating model](COMPANY-AND-OPERATING-MODEL.md)
+- [Command-centre and CMS plan](https://github.com/auraofintelligence/missing-middle-command-centre/blob/main/docs/COMMAND-CENTRE-PLAN.md)
+- [Full company plan as a web-readable document](../content/plan.md)
 
-1. In Cloudflare **Workers & Pages**, create a Worker connected to **auraofintelligence/missing-middle-infrastructure**. Add this repository to the Cloudflare GitHub app's selected repositories if it is not offered.
-2. Use the settings below.
-3. After creating the Worker, set **Settings > Build > Build watch paths** to include only `content/publication-manifest.json`.
-4. Keep the successful deployment URL as the actual site address. Configure `SITE_URL` in the GitHub repository's Actions variables later if canonical links and a populated sitemap are wanted, then rerun the publication workflow.
+The company website and downloads are built. The command centre is a written application plan; there is no running command-centre interface yet.
 
-| Setting | Value |
+## Put the company website online
+
+**Component to create now:** one Cloudflare **Worker**, named `missing-middle-infrastructure`, connected to its GitHub repository. Its static website files are already configured. This public site requires no database, R2 bucket or Access application.
+
+### 1. Add this repository to your existing selected access
+
+1. Open [GitHub: Installed GitHub Apps](https://github.com/settings/installations).
+2. Find **Cloudflare Workers and Pages** and select **Configure**.
+3. Scroll to **Repository access**.
+4. Keep **Only select repositories** selected.
+5. In **Select repositories**, add **missing-middle-infrastructure**. Keep your existing selected repositories.
+6. Select **Save**.
+
+Only this new repository needs to be added for this deployment. Leave `missing-middle-command-centre` until its application is ready to deploy. Whole-account repository access is not required.
+
+### 2. Create the application in Cloudflare
+
+1. Open [Cloudflare: Workers & Pages](https://dash.cloudflare.com/?to=/:account/workers-and-pages). Choose your Cloudflare account if prompted.
+2. Select **Create application**.
+3. Select the **GitHub** import option. Complete GitHub authorisation if prompted.
+4. Select the account **auraofintelligence** and repository **missing-middle-infrastructure**.
+5. On the project configuration screen, enter:
+
+| Field | Exact value |
 | --- | --- |
-| Worker name | `missing-middle-infrastructure` |
+| Project / Worker name | `missing-middle-infrastructure` |
 | Production branch | `main` |
-| Root directory | Repository root |
 | Build command | `python scripts/stage_public.py` |
 | Deploy command | `npx wrangler deploy` |
-| Build watch include path | `content/publication-manifest.json` |
-| Build token | Create a new Workers Builds token for this setup, or select an existing token intentionally authorised for this Worker |
-| Static assets | `./dist`, already declared in `wrangler.jsonc` |
+| Root directory, if shown | Leave blank, or keep the default `/`, for the repository root |
+| API token, if shown | **Create new token**, allowing Cloudflare to create it |
+| Build variables / secrets | Leave empty for this first deployment |
 
-No Cloudflare API token needs to be pasted into a GitHub file or chat. The native Git integration holds its own build configuration and token. The repository config does not itself connect a GitHub account or create a Cloudflare project.
+6. Select **Save and Deploy**.
+7. When deployment succeeds, open the **workers.dev** link shown for this Worker. That is the website to review.
+
+The assets directory is already `./dist` in `wrangler.jsonc`; there is no separate assets component to create. If you are shown a Pages **Framework preset** or **Build output directory** form, return to **Create application** and choose the Worker GitHub import.
+
+### 3. Set one update rule
+
+1. Open your **missing-middle-infrastructure** Worker.
+2. Open **Settings** > **Build** (some dashboard versions label it **Builds**).
+3. Find **Build watch paths** and edit it.
+4. Replace the default include `*` with `content/publication-manifest.json`.
+5. Leave exclude paths empty, then **Save**.
+
+This makes Cloudflare deploy the checked publication after GitHub finishes generating it.
+
+**Finished:** the public website can now be reviewed at the displayed workers.dev address. A custom domain, `SITE_URL` and the private command-centre resources can be handled separately.
+
+<details>
+<summary>Technical background and later configuration</summary>
 
 ## Automatic update path
 
@@ -52,12 +92,12 @@ Its repository and deployment are separate. Do not deploy the public asset confi
 
 Database migrations and application deployment are separate operations. Verify the actual access policy, issuer/audience, account provisioning, resource bindings and runtime rejection behaviour before storing real project records. The full private plan defines the implementation gates.
 
-## Primary references checked 27 November 2026
 
-- [Workers Builds Git integration](https://developers.cloudflare.com/workers/ci-cd/builds/git-integration/)
-- [Build configuration and token](https://developers.cloudflare.com/workers/ci-cd/builds/configuration/)
-- [Build image and Python selection](https://developers.cloudflare.com/workers/ci-cd/builds/build-image/)
-- [Build watch paths](https://developers.cloudflare.com/workers/ci-cd/builds/build-watch-paths/)
-- [Static Assets directory and Worker-first routing](https://developers.cloudflare.com/workers/static-assets/binding/)
-- [Access with Workers and its Static Assets limitations](https://developers.cloudflare.com/workers/configuration/cloudflare-access/)
-- [Validating Access JWTs](https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/authorization-cookie/validating-json/)
+</details>
+
+## Official instructions checked 27 November 2026
+
+- [Create application, import GitHub, Save and Deploy](https://developers.cloudflare.com/workers/ci-cd/builds/)
+- [GitHub app installation and selected repository access](https://developers.cloudflare.com/workers/ci-cd/builds/git-integration/github-integration/)
+- [Project fields and Cloudflare-generated build token](https://developers.cloudflare.com/workers/ci-cd/builds/configuration/)
+- [Settings > Build > Build watch paths](https://developers.cloudflare.com/workers/ci-cd/builds/build-watch-paths/)

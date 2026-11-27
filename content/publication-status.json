@@ -1,0 +1,16 @@
+{
+  "title": "Missing Middle Infrastructure",
+  "edition": "2.0",
+  "date": "2026-11-27",
+  "site_url": null,
+  "chapters": 12,
+  "html_pages": 32,
+  "heroes": 17,
+  "source_records": 14,
+  "originals_present": 13,
+  "missing_originals": [
+    "Local Government Funding Inquiry Submission(20261029-080754).pdf"
+  ],
+  "project_links": 19,
+  "plan_sha256": "d24ca6654b76c66d22ab3a6ca4ad52a4e7d05fe266b7cf2682cbb3c5c62737d5"
+}

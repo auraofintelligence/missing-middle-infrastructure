@@ -1,0 +1,26 @@
+# Missing Middle Infrastructure
+
+Company delivery and co-operative management plan by Luke Nathan Hayes, working edition 2.0, 27 November 2026. Missing Middle Infrastructure is a working company title, not a statement of incorporation.
+
+Read content/plan.md and briefs/current-direction.md before interpreting the archive. Preserve the separate delivery company, bounded suppliers, local co-operative management, finite investor returns, co-operative ownership pathway and personal data ownership. All original and third-party rights remain in force. Discovery is not a blanket AI-training permission.
+
+- [The invitation](index.html)
+- [Company and co-ops](federation.html)
+- [National discovery](national-discovery.html)
+- [Installation & heat](installation.html)
+- [Workforce learning](learning.html)
+- [What runs here](workloads.html)
+- [Finance & ownership](finance.html)
+- [The numbers](economics.html)
+- [Generational renewal](renewal.html)
+- [Law & stewardship](law-and-stewardship.html)
+- [Component briefs](component-briefs.html)
+- [Next development](next-development.html)
+- [Document library](sources.html)
+- [Project connections](connections.html)
+- [Downloads](downloads.html)
+- [Licence](licence.html)
+- [All pages](sitemap.html)
+
+- [Manuscript](content/plan.md)
+- [Licence](LICENCE.md)

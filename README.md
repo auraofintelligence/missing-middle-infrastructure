@@ -37,7 +37,7 @@ The co-op hub is being developed independently. This repository defines its own 
 
 Target hosting is the owner's **Cloudflare Workers account**, with GitHub-connected automatic builds. No ChatGPT Sites project is used.
 
-The public source and deployment foundation are being prepared. No live Cloudflare URL, database, login service, supplier appointment or operating handover is claimed by this README. The command centre is a specification until its implementation gates and access checks are completed.
+The public source and deployment foundation are prepared in this repository. The publication workflow records fresh build results. No live Cloudflare URL, database, login service, supplier appointment or operating handover is claimed by this README. The command centre is a specification until its implementation gates and access checks are completed.
 
 ## Source, rights and continuity
 

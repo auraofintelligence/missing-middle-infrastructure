@@ -1,0 +1,83 @@
+name: Build public company publication
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'content/**'
+      - 'assets/**'
+      - 'documents/originals/**'
+      - 'briefs/**'
+      - 'scripts/**'
+      - 'LICENCE.md'
+      - 'RIGHTS.md'
+      - 'AGENTS.md'
+      - 'README.md'
+      - 'wrangler.jsonc'
+      - 'requirements-publication.txt'
+      - '.python-version'
+      - '.github/workflows/publication.yml'
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: missing-middle-publication-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  publication:
+    if: github.repository == 'auraofintelligence/missing-middle-infrastructure'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    env:
+      SITE_URL: ${{ vars.SITE_URL }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version-file: '.python-version'
+          cache: 'pip'
+          cache-dependency-path: requirements-publication.txt
+      - name: Install publication tools
+        run: |
+          python -m pip install -r requirements-publication.txt
+          sudo apt-get update -qq
+          sudo apt-get install -y libreoffice-writer fonts-liberation fonts-dejavu-core
+      - name: Build and check current public editions
+        run: |
+          python -m compileall -q scripts/build.py scripts/finalise.py scripts/site_config.py scripts/stage_public.py
+          python scripts/build.py --pdf --check
+          python scripts/finalise.py
+          python scripts/stage_public.py --record
+      - name: Keep the checked publication for review
+        uses: actions/upload-artifact@v4
+        with:
+          name: missing-middle-public-publication
+          path: |
+            dist/
+            content/build-report.json
+            content/publication-status.json
+            content/publication-manifest.json
+          if-no-files-found: error
+          retention-days: 14
+      - name: Commit generated public editions
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: |
+          test "$GITHUB_REPOSITORY" = 'auraofintelligence/missing-middle-infrastructure'
+          git fetch origin main
+          test "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" || { echo 'Main changed during this build. The newer workflow must finish its own publication.'; exit 1; }
+          python scripts/stage_public.py --git-add
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Build checked company site and matching public downloads'
+            git push origin HEAD:main
+          fi

@@ -20,9 +20,17 @@ The report records **12 chapters, 32 HTML pages including source readers, 17 her
 
 Thirteen of fourteen registered original documents are present. The exact Local Government Funding Inquiry Submission edition identified as D11 was already missing from the source; it remains explicitly recorded as missing. No substitute edition was invented.
 
+## Production deployment, 28 November 2026
+
+- [Successful favicon publication and deployment run](https://github.com/auraofintelligence/missing-middle-infrastructure/actions/runs/46121517552) on source commit `c11f2c5286468e6b38c28a3a2535d0a8873f1b5d`.
+- Cloudflare reports deployment `244be680-0743-4d93-82c6-dcabccfef3d6` with version `d58339a8-8316-4c34-9611-5b4618f87bc4` at 100% from 28 November 2026 07:32 UTC.
+- [Live homepage](https://missing-middle-infrastructure.auraofintelligence.workers.dev/) displayed the plan and navigation. The [source register](https://missing-middle-infrastructure.auraofintelligence.workers.dev/sources.html) displayed 33 entries and original/reader links; the [downloads page](https://missing-middle-infrastructure.auraofintelligence.workers.dev/downloads.html) displayed PDF, Word and source-pack links.
+- The HTML head linked ICO, PNG, SVG and Apple touch icon variants. The [live SVG](https://missing-middle-infrastructure.auraofintelligence.workers.dev/assets/favicon-v2.svg) visibly displayed the mint pillars and gold rack mark.
+- The PDF URL opened in the browser, but its viewer did not render a page during this check. The build verified the generated file; visual PDF inspection remains unconfirmed.
+
 ## Verification limits
 
-This is a successful source/publication build, not a live Cloudflare deployment. No Cloudflare project, domain, Access policy, backend account, D1 database or R2 bucket was created in this work. No live application security or visual browser acceptance run is claimed.
+The public Worker is a static-assets publication. It has no Access policy, backend account, D1 database or R2 bucket. No live private application security or full visual acceptance run is claimed.
 
 The command centre contains architecture and build documents only. Its source repository was public during preparation; those documents contain no actual contacts, commercial agreements, credentials or operational records. Private runtime behaviour remains an implementation gate.
 
@@ -30,4 +38,4 @@ The original source repository was not edited, and the independently developed c
 
 ## Remaining setup
 
-Connect the public repository to Cloudflare using [CLOUDFLARE-SETUP.md](CLOUDFLARE-SETUP.md). Confirm source visibility for the command-centre repository. Implement and verify the private foundation against its documented acceptance criteria before entering real project records.
+The public repository already deploys through GitHub Actions; do not add a competing native build connection. Confirm source visibility for the command-centre repository. Implement and verify the private foundation against its documented acceptance criteria before entering real project records.

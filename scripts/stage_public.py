@@ -22,7 +22,7 @@ PAGES = (
     "sources.html", "connections.html", "downloads.html", "licence.html",
     "sitemap.html", "presentation.html", "404.html",
 )
-ROOT_FILES = ("robots.txt", "sitemap.xml", "llms.txt", "LICENCE.md", "RIGHTS.md")
+ROOT_FILES = ("robots.txt", "sitemap.xml", "llms.txt", "LICENCE.md", "RIGHTS.md", "favicon.ico")
 CONTENT_FILES = ("content/plan.md", "content/sources.json", "content/artwork.json", "content/embedded-links.json")
 BRIEFS = tuple("briefs/" + name + ".md" for name in (
     "delivery", "commercial", "programme", "current-direction", "site-brief",

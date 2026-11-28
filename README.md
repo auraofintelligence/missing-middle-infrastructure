@@ -35,9 +35,9 @@ The co-op hub is being developed independently. This repository defines its own 
 
 ## Hosting and current status
 
-Target hosting is the owner's **Cloudflare Workers account**, with automatic production deployments from GitHub Actions using a Worker-scoped external CI/CD token. See the [deployment setup](docs/CLOUDFLARE-SETUP.md) and [publication workflow](.github/workflows/publication.yml). Native Workers Builds is not required. No ChatGPT Sites project is used.
+The public site is live on the owner's **Cloudflare Workers account** at [missing-middle-infrastructure.auraofintelligence.workers.dev](https://missing-middle-infrastructure.auraofintelligence.workers.dev/). Commits to `main` trigger checked publication and production deployment through GitHub Actions using a Worker-scoped external CI/CD token. See the [deployment setup](docs/CLOUDFLARE-SETUP.md) and [publication workflow](.github/workflows/publication.yml). Native Workers Builds is not required. No ChatGPT Sites project is used.
 
-The public source and deployment foundation are prepared in this repository. The publication workflow records fresh build results. No live Cloudflare URL, database, login service, supplier appointment or operating handover is claimed by this README. The command centre is a specification until its implementation gates and access checks are completed.
+The [28 November deployment run](https://github.com/auraofintelligence/missing-middle-infrastructure/actions/runs/46121517552) completed successfully. Cloudflare reports the new version fully deployed, and the homepage, source register, downloads page and new favicon were checked live. The PDF URL opens, but page rendering in the browser PDF viewer was not confirmed. See [verification](docs/VERIFICATION.md). The public site has no database or login service. The command centre remains a specification until its implementation gates and access checks are completed.
 
 ## Source, rights and continuity
 
@@ -45,4 +45,4 @@ The original repository remains unchanged. This is an independent derivative, wi
 
 [Strange But True Public Source Licence](LICENCE.md). Original work copyright 2026 Luke Nathan Hayes / Strange But True / Aura of Intelligence. Commercial and corporate rights remain reserved.
 
-Prepared 27 November 2026. Australian English, AUD and metric units.
+Updated 28 November 2026. Australian English, AUD and metric units.

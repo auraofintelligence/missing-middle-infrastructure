@@ -22,9 +22,11 @@ A proposed Australian infrastructure delivery company, developed from [Installin
 [Current direction](briefs/current-direction.md)  
 [Full public manuscript](content/plan.md)
 
-The private CMS and project command centre are planned in a separate repository. This public site contains explanatory material and approved public output only. A repository's visibility does not itself secure a deployed application.
+The separate [Missing Middle Command Centre](https://github.com/auraofintelligence/missing-middle-command-centre) now has a deployed private workspace, Webmaster account, isolated fictional demonstration, project records and national postcode/catchment planning. Its later delivery, grant administration, private file storage, payment and co-op handover integrations remain under development. This public site contains explanatory material and approved public output only. A repository's visibility does not itself secure a deployed application.
 
 ## Connected programmes
+
+- [Missing Middle Financing](https://github.com/auraofintelligence/missing-middle-financing): separate editable financial, staffing, training and agreement-planning workbench, including spreadsheet export and a preserved document archive.
 
 - [ready SET Co-op](https://ready-setco.auraofintelligence.workers.dev/index.html): formation, workforce and local operations pathway.
 - [Co-op formation and governance source](https://github.com/auraofintelligence/ready-set-co-op-trust-hub): separately maintained.
@@ -37,7 +39,7 @@ The co-op hub is being developed independently. This repository defines its own 
 
 The public site is live on the owner's **Cloudflare Workers account** at [missing-middle-infrastructure.auraofintelligence.workers.dev](https://missing-middle-infrastructure.auraofintelligence.workers.dev/). Commits to `main` trigger checked publication and production deployment through GitHub Actions using a Worker-scoped external CI/CD token. See the [deployment setup](docs/CLOUDFLARE-SETUP.md) and [publication workflow](.github/workflows/publication.yml). Native Workers Builds is not required. No ChatGPT Sites project is used.
 
-The [28 November deployment run](https://github.com/auraofintelligence/missing-middle-infrastructure/actions/runs/46121517552) completed successfully. Cloudflare reports the new version fully deployed, and the homepage, source register, downloads page and new favicon were checked live. The PDF URL opens, but page rendering in the browser PDF viewer was not confirmed. See [verification](docs/VERIFICATION.md). The public site has no database or login service. The command centre remains a specification until its implementation gates and access checks are completed.
+The [28 November deployment run](https://github.com/auraofintelligence/missing-middle-infrastructure/actions/runs/46121517552) completed successfully. Cloudflare reports the new version fully deployed, and the homepage, source register, downloads page and new favicon were checked live. The PDF URL opens, but page rendering in the browser PDF viewer was not confirmed. See [verification](docs/VERIFICATION.md). The public site has no database or login service. The separate command centre has an initial operational implementation; consult its [current build status](https://github.com/auraofintelligence/missing-middle-command-centre/blob/main/docs/BUILD-STATUS.md) for the actual release and outstanding gates. The original company implementation matrix is an earlier plan, not the current command-centre inventory.
 
 ## Source, rights and continuity
 

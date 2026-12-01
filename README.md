@@ -6,7 +6,7 @@ A proposed Australian infrastructure delivery company, developed from [Installin
 
 ## Role in Aura of Intelligence
 
-This is the community-compute infrastructure delivery component of **[Aura of Intelligence](https://auraofintelligence.github.io/)**, Luke Nathan Hayes's single master system for Joyful Responsible Abundance. It develops the proposed pathway from postcode and host discovery to site feasibility, finance, procurement, specialist installation, commissioning, heat reuse and local co-operative management. The financing workbench, private delivery workspace and Ready SET Co-op provide connected parts of that pathway, with their actual responsibilities recorded separately.
+This is the community-compute infrastructure delivery component of **[Aura of Intelligence](https://auraofintelligence.github.io/)**, Luke Nathan Hayes's single master system for Joyful Responsible Abundance. It develops the proposed pathway from postcode and host discovery to site feasibility, finance, procurement, specialist installation, commissioning, heat reuse and local co-operative management. The financing workbench, private delivery workspace and ready SET Co-op provide connected parts of that pathway, with their actual responsibilities recorded separately.
 
 [Open the website](https://missing-middle-infrastructure.auraofintelligence.workers.dev/) · [Explore the master system's project map](https://auraofintelligence.github.io/project-atlas/)
 
@@ -34,7 +34,7 @@ The separate [Missing Middle Command Centre](https://github.com/auraofintelligen
 
 - [Missing Middle Financing](https://github.com/auraofintelligence/missing-middle-financing): separate editable financial, staffing, training and agreement-planning workbench, including spreadsheet export and a preserved document archive.
 
-- [ready SET Co-op](https://ready-setco.auraofintelligence.workers.dev/index.html): formation, workforce and local operations pathway.
+- [ready SET Co-op](https://readysetco-op.com/): formation, workforce and local operations pathway.
 - [Co-op formation and governance source](https://github.com/auraofintelligence/ready-set-co-op-trust-hub): separately maintained.
 - [Cultural Intelligence Node](https://github.com/auraofintelligence/ready-set-co-op-cultural-intelligence-node): local workloads, learning, cultural permissions and node briefs.
 - [Joyful Responsible Abundance](https://auraofintelligence.github.io/joyful-responsible-abundance/index.html): wider purpose, shared capacity and practical local control.

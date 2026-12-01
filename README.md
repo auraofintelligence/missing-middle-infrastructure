@@ -4,6 +4,12 @@
 
 A proposed Australian infrastructure delivery company, developed from [Installing the Missing Middle](https://github.com/auraofintelligence/installing-the-missing-middle). The company coordinates sites, funding, procurement, specialist installation, commissioning and an agreed transition into local management. This is a working business and delivery model, not a statement that a company has been registered or contracts awarded.
 
+## Role in Aura of Intelligence
+
+This is the community-compute infrastructure delivery component of **[Aura of Intelligence](https://auraofintelligence.github.io/)**, Luke Nathan Hayes's single master system for Joyful Responsible Abundance. It develops the proposed pathway from postcode and host discovery to site feasibility, finance, procurement, specialist installation, commissioning, heat reuse and local co-operative management. The financing workbench, private delivery workspace and Ready SET Co-op provide connected parts of that pathway, with their actual responsibilities recorded separately.
+
+[Open the website](https://missing-middle-infrastructure.auraofintelligence.workers.dev/) · [Explore the master system's project map](https://auraofintelligence.github.io/project-atlas/)
+
 ## The operating model
 
 - Invite participation across all postcodes in parallel. The planning scenario remains 3,000 rack-equivalent nodes for a future population of 30 million, with deployment following suitable hosts, workloads, people, finance and engineering.

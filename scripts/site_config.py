@@ -1,4 +1,4 @@
-"""Shared publication identity. SITE_URL is supplied only for a confirmed deployment."""
+"""Shared publication identity with the confirmed public Worker as the default."""
 import os
 from urllib.parse import urlsplit
 
@@ -19,7 +19,8 @@ def publication_base(value):
         raise ValueError('SITE_URL must be a confirmed HTTPS site address without credentials, query or fragment.')
     return value.rstrip('/') + '/'
 
-BASE = publication_base(os.environ.get('SITE_URL', ''))
+CONFIRMED_SITE_URL = 'https://missing-middle-infrastructure.auraofintelligence.workers.dev/'
+BASE = publication_base(os.environ.get('SITE_URL') or CONFIRMED_SITE_URL)
 
 def document_link(path):
     return BASE + path if BASE else REPO + '/blob/main/' + path

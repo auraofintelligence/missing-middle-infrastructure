@@ -98,6 +98,11 @@ def build_web():
  write('404.html',shell('404','Let’s find the right chapter','The page may have moved. The plan and complete source library are here.','<section class="wrap wide-section"><a class="button" href="index.html">Open the plan</a> <a href="sitemap.html">All pages</a></section>',art=False))
  write('.nojekyll','')
  robots='# Public discovery does not grant reuse or training rights beyond LICENCE.md.\n'
+ robots+='# Crawler preferences are not authentication or access controls.\n\n'
+ for agent in ('*','OAI-SearchBot','Claude-SearchBot'):
+  robots+='User-agent: '+agent+'\nAllow: /\n\n'
+ for agent in ('GPTBot','ClaudeBot','Google-Extended'):
+  robots+='User-agent: '+agent+'\nDisallow: /\n\n'
  if BASE:robots+='Sitemap: '+BASE+'sitemap.xml\n'
  else:robots+='# SITE_URL is not configured. No live deployment address is claimed.\n'
  write('robots.txt',robots)

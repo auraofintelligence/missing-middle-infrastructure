@@ -1,7 +1,7 @@
 {
   "schema": "missing-middle-publication.v1",
   "repository": "auraofintelligence/missing-middle-infrastructure",
-  "source_commit": "c11f2c5286468e6b38c28a3a2535d0a8873f1b5d",
+  "source_commit": "3dfd66e7ec5a9f67f09267cdae69a8b59b577bc7",
   "site_url": "",
   "inputs": {
     ".github/workflows/publication.yml": "225ccd695b3cb17356bd44ca411f2c6dcf793f4991574877ab86ba57343b1279",
@@ -124,9 +124,9 @@
     "documents/readers/D13.html": "38e70d6c312a40fcc5900fb066c021438918ef94d70fa8c61924f9040c9e3013",
     "documents/readers/D14.html": "e91b92b8ab7bddc859b12dddf8303fc01321afd16db44396a402d090015bdc26",
     "downloads.html": "c98208a6971f2c51d79c9bbb4202132270cb4d054ad794ab79b1c2fc0cfea7e6",
-    "downloads/Installing-the-Missing-Middle-Plan.docx": "7f14192c8db9e57e11c6e9b858eca0f3bd44210972b92e91c12bad7bed57efa8",
-    "downloads/Installing-the-Missing-Middle-Plan.pdf": "6aae3347ccf6aab0e2aa65352f01d82c7410289e372765ece9dd7268a0d90883",
-    "downloads/Installing-the-Missing-Middle-Source-Pack.zip": "f4e769dbdeb23a32077b409c6339641bf40e8014c608398daddcde6dabfc3b27",
+    "downloads/Installing-the-Missing-Middle-Plan.docx": "e6e46b4a5ba19e8059b1a1908b802b99307f8b776b96c0d9e6bc618f1a89ccab",
+    "downloads/Installing-the-Missing-Middle-Plan.pdf": "56b2742b7ea1276f278df2d6d133cff0043afdf14affc175c018f504c96563da",
+    "downloads/Installing-the-Missing-Middle-Source-Pack.zip": "eff5e5e2e500e5b081fd6d4d6a4c9e4daf6a8121b5d7dc3c2dfefb7ae1458741",
     "downloads/plan-version.json": "8282850b5ac10149277f52c23f207b84c862020929c3e67aae3ababf5bf79999",
     "economics.html": "95b5f6b5ff9eb78dfc3e9c4ca7ed1ce8138e8ab4cfa891bf753b65bada65abf2",
     "favicon.ico": "7d4b74cec14ed8f1682837d0e5fa4e37ae668bb4c907e51a3b3e59bb7552dbfe",
